@@ -1,0 +1,202 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard</title>
+<style>
+*{margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+font-family:sans-serif;
+
+}
+body{
+display: flex;
+background: #f1f5f9;
+
+}
+.sidebar{
+width: 250px;
+height: 100vh;
+
+background: #0f172a;
+color: white;
+padding: 20px;
+}
+.sidebar h2{
+margin-bottom: 30px;
+color: #38bdf8;
+}
+
+.sidebar a{
+display: block;
+color: #cbd5e1;
+text-decoration: none;
+margin:15px 0;
+padding: 10px;
+font-size: 15px;
+}
+.sidebar a:hover{
+background:#b1c0d9;
+color: rgb(160, 7, 132);
+padding:5px;
+border-radius: 5px;
+
+}
+.main{
+flex: 1;
+padding: 20px;
+
+}
+.topbar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 20px;
+}
+.topbar h1{
+    color: #333;
+
+}
+.topbar p{
+
+ font-size: 24px;
+font-weight: bold;
+color: #0f172a;
+    
+}
+.topbar button{
+padding: 8px 16px;
+background:#1a73e8;
+color:white;
+border:none;
+border-radius: 5px;
+cursor: pointer;
+}
+.cards{
+
+    display: flex;
+    gap: 20px;
+}
+.card{
+
+flex: 1;
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color: #1a73e8;
+}
+.card p{
+font-size: 24px;
+font-weight: bold;
+color: #0f172a;
+}
+.table-container{
+
+margin-top: 30px;
+background: white;
+
+border-radius: 10px;
+overflow: hidden;
+padding: 20px;
+box-shadow: 0 4px 25px rgba(0,0,0,0.08);
+
+
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+padding: 12px ;
+border-bottom: 1px solid #eee;
+text-align: left;
+}th{
+background: #f8fafc;
+
+}
+
+.status{
+padding: 5px 10px ;
+border-radius: 5px;
+font-size: 12px;
+}
+.Pending{background: orange;color: white;
+cursor: pointer;
+}
+.progress{background: blue;color: white;
+cursor: pointer;}
+.resolved{background: green;color: white;
+cursor: pointer;}
+
+
+</style>
+
+</head>
+<body>
+    <div class="sidebar">
+<h2>UniFix</h2>
+<a href="#">dashboard</a>
+<a href="report.html">Report Issue</a>
+<a href="myissues.html">My Issue</a>
+<a href="profile.html">Profile</a>
+<a href="index.html">Logout</a>
+ </div>
+<div class="main">
+<div class="topbar">
+    <h1>Dashboard</h1>
+    <p>Welcome,Students</p>
+    <button>+ Report Issue</button>
+</div>
+
+<div class="cards">
+<div class="card">
+<h3>Total Issues</h3>
+<p>12</p>
+</div>
+
+<div class="card">
+<h3>Pending</h3>
+<p>5</p>
+</div>
+
+<div class="card">
+<h3>Resolved</h3>
+<p>7</p>
+</div>
+</div>
+<div class="table-container">
+    <h3>Recent Issues</h3>
+<table>
+<tr>
+<th>Title</th>
+<th>Category</th>
+<th>Status</th>
+</tr>
+<tr>
+<td>No Water</td>
+<td>Water</td>
+<td><span class="status Pending">Pending</span></td>
+</tr>
+
+<tr>
+<td>Wifi Problem</td>
+<td>Internet</td>
+<td><span class="status progress">In progress</span></td>
+</tr>
+<tr>
+<td>Light Issue</td>
+<td>Electricity</td>
+<td><span class="status resolved">Resolved</span></td>
+</tr>
+</table>
+</div>
+
+</body>
+</html>
